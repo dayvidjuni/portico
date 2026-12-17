@@ -1,0 +1,152 @@
+[
+  {
+    "nombre": "Juan Pérez",
+    "departamento": "Ventas",
+    "sueldo": 30000.0
+  },
+  {
+    "nombre": "María García",
+    "departamento": "Marketing",
+    "sueldo": 32000.0
+  },
+  {
+    "nombre": "Pedro Rodríguez",
+    "departamento": "Recursos Humanos",
+    "sueldo": 28000.0
+  },
+  {
+    "nombre": "Ana López",
+    "departamento": "Contabilidad",
+    "sueldo": 35000.0
+  },
+  {
+    "nombre": "Carlos Sánchez",
+    "departamento": "TI",
+    "sueldo": 40000.0
+  },
+  {
+    "nombre": "Laura Fernández",
+    "departamento": "Ventas",
+    "sueldo": 31000.0
+  },
+  {
+    "nombre": "David González",
+    "departamento": "Marketing",
+    "sueldo": 33000.0
+  },
+  {
+    "nombre": "Sofía Ruiz",
+    "departamento": "Recursos Humanos",
+    "sueldo": 29000.0
+  },
+  {
+    "nombre": "Pablo Díaz",
+    "departamento": "Contabilidad",
+    "sueldo": 36000.0
+  },
+  {
+    "nombre": "Elena Jiménez",
+    "departamento": "TI",
+    "sueldo": 41000.0
+  },
+  {
+    "nombre": "Miguel Hernández",
+    "departamento": "Ventas",
+    "sueldo": 30500.0
+  },
+  {
+    "nombre": "Isabel Moreno",
+    "departamento": "Marketing",
+    "sueldo": 32500.0
+  },
+  {
+    "nombre": "Francisco Muñoz",
+    "departamento": "Recursos Humanos",
+    "sueldo": 28500.0
+  },
+  {
+    "nombre": "Carmen Romero",
+    "departamento": "Contabilidad",
+    "sueldo": 35500.0
+  },
+  {
+    "nombre": "José Alonso",
+    "departamento": "TI",
+    "sueldo": 40500.0
+  },
+  {
+    "nombre": "Antonia Navarro",
+    "departamento": "Ventas",
+    "sueldo": 31500.0
+  },
+  {
+    "nombre": "Manuel Gil",
+    "departamento": "Marketing",
+    "sueldo": 33500.0
+  },
+  {
+    "nombre": "Luisa Vega",
+    "departamento": "Recursos Humanos",
+    "sueldo": 29500.0
+  },
+  {
+    "nombre": "Jorge Ramos",
+    "departamento": "Contabilidad",
+    "sueldo": 36500.0
+  },
+  {
+    "nombre": "Sara Delgado",
+    "departamento": "TI",
+    "sueldo": 41500.0
+  },
+  {
+    "nombre": "Ricardo Morales",
+    "departamento": "Ventas",
+    "sueldo": 30200.0
+  },
+  {
+    "nombre": "Beatriz Castro",
+    "departamento": "Marketing",
+    "sueldo": 32200.0
+  },
+  {
+    "nombre": "Fernando Rubio",
+    "departamento": "Recursos Humanos",
+    "sueldo": 28200.0
+  },
+  {
+    "nombre": "Cristina Sanz",
+    "departamento": "Contabilidad",
+    "sueldo": 35200.0
+  },
+  {
+    "nombre": "Sergio Núñez",
+    "departamento": "TI",
+    "sueldo": 40200.0
+  },
+  {
+    "nombre": "Marta Ortega",
+    "departamento": "Ventas",
+    "sueldo": 31200.0
+  },
+  {
+    "nombre": "Andrés Guerrero",
+    "departamento": "Marketing",
+    "sueldo": 33200.0
+  },
+  {
+    "nombre": "Patricia Cano",
+    "departamento": "Recursos Humanos",
+    "sueldo": 29200.0
+  },
+  {
+    "nombre": "Roberto Prieto",
+    "departamento": "Contabilidad",
+    "sueldo": 36200.0
+  },
+  {
+    "nombre": "Eva Domínguez",
+    "departamento": "TI",
+    "sueldo": 41200.0
+  }
+]

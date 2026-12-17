@@ -1,0 +1,30 @@
+{
+  "name": "portico",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c green,yellow \"node --watch backend/server.js\" \"vite --config frontend/vite.config.js\"",
+    "build": "vite build --config frontend/vite.config.js",
+    "start": "node backend/server.js",
+    "seed": "node backend/seed.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.2.8",
+    "@fontsource-variable/fraunces": "^5.2.8",
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "lucide-react": "^0.562.0",
+    "mongoose": "^9.1.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "concurrently": "^9.2.1",
+    "vite": "^7.3.1"
+  }
+}
